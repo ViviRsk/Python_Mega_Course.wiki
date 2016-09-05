@@ -1,4 +1,6 @@
-# Application 2: Creating Leaflet Wepmaps with Python and Folium
+# Table of Content
+
+## Demonstration of the Web Mapping Application
 
 
 
