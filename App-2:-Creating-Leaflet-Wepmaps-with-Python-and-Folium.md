@@ -1,6 +1,6 @@
 # Table of Content
 
-## Demonstration of the Web Mapping Application
+## 2.1. Demonstration of the Web Mapping Application
 
 
 
